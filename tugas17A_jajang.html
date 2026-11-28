@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Input Mahasiswa</title>
+    <!-- CSS eksternal -->
+    <link rel="stylesheet" href="tugas17_jajang.css">
+</head>
+<body>
+
+<!-- HEADER: foto Jajang dan nama universitas -->
+<header>
+    <img class="foto-header" src="foto_jajang.jpeg" alt="Foto Jajang">
+    <div>
+        <h2>UNIVERSITAS JAJANG JAYA</h2>
+        <p>Dashboard Sistem Akademik</p>
+    </div>
+</header>
+
+<!-- MENU: link berpindah antar halaman (MPA) -->
+<nav>
+    <a class="menu" href="tugas17_jajang.html">Dashboard</a>
+    <a class="menu aktif" href="tugas17A_jajang.html">Input Mahasiswa</a>
+    <a class="menu" href="tugas17B_jajang.html">Data Mahasiswa</a>
+</nav>
+
+<!-- HALAMAN INPUT MAHASISWA -->
+<section class="halaman">
+    <div class="kotak">
+        <h2>Input Data Mahasiswa</h2>
+        <form id="formMahasiswa">
+            <label>NIM</label><br>
+            <input type="text" id="nim" placeholder="Masukkan NIM">
+            <br>
+            <label>Nama Mahasiswa</label><br>
+            <input type="text" id="nama" placeholder="Masukkan Nama">
+            <br>
+            <label>Program Studi</label><br>
+            <select id="prodi">
+                <option value="">Pilih Program Studi</option>
+                <option value="Sistem Informasi">Sistem Informasi</option>
+                <option value="Teknik Informatika">Teknik Informatika</option>
+                <option value="Manajemen">Manajemen</option>
+            </select>
+            <br><br>
+            <button type="submit">Simpan Data</button>
+            <button type="reset">Reset</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER: tanpa foto, berisi link menu dan teks -->
+<footer>
+    <p><strong>UNIVERSITAS JAJANG JAYA</strong></p>
+    <p class="menu-footer">
+        <a href="tugas17_jajang.html">Dashboard</a> |
+        <a href="tugas17A_jajang.html">Input Mahasiswa</a> |
+        <a href="tugas17B_jajang.html">Data Mahasiswa</a>
+    </p>
+    <p>Sistem Informasi Akademik &copy; 2026 | Jajang</p>
+</footer>
+
+<!-- JavaScript eksternal -->
+<script src="tugas17_jajang.js"></script>
+
+</body>
+</html>
